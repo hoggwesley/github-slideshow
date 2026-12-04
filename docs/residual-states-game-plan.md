@@ -206,3 +206,64 @@ Scope: **S** = mostly Tape + one set-piece, **M** = half playable, **L** = fully
 4. **Baseline device:** which Retroid/AYN do you own? That sets the performance budget.
 5. **Narration:** text-only VHS subtitles, or will any of it be voiced?
 6. **Art pipeline:** you model; do you want me writing Blender scripts for blockout geometry (walls, shelves, set pieces), with characters done by hand?
+
+---
+
+## 8. If we drop low-poly 3D (v0.2)
+
+Nothing in sections 3-5 depends on how the game is drawn. Tone, the Crowd Duel, Humidity, Protagonist Profiles and the minigames are all logic. Only the art pipeline changes.
+
+| Option | Third-person feel? | Who makes the art | Cost | Verdict |
+|---|---|---|---|---|
+| **A. Drawn sprites / paper cutouts standing in simple 3D rooms** (Doom, Paper Mario, Octopath) | Yes: camera behind and above, can orbit | You draw characters; rooms are basic boxes with painted textures | Low-medium | **My pick** |
+| **B. Painted fixed-angle scenes you walk around in** (point-and-click, Resident Evil backdrops) | Yes, but the camera is fixed | You paint each scene | Low per scene, adds up | Great for interiors; pairs with A |
+| **C. Painted isometric** (Disco Elysium) | Reads as top-down-ish | You paint | Medium | Best for dialogue-heavy RPG; risks the feel you dislike |
+| **D. First-person sprites** (Doom proper) | No | You draw NPCs only | Lowest 3D | Cheapest, but breaks your third-person preference |
+| **E. The Feed is the game** (Hypnospace Outlaw style) | N/A | UI and text | Lowest | Most original fit for this world; see section 9 |
+| **F. Your hybrid: top-down levels plus vertical side-scroll** | No | You draw | Medium | Works, but it builds the two modes you said you rarely enjoy |
+
+**Why A.** Doom's own enemies are flat sprites in 3D rooms. You get depth, a movable camera and a third-person view without modeling, rigging or 3D animation. The South Park: Stick of Truth look you like is cutout animation: a few body parts moved with simple tweens. One base cutout skeleton with swappable heads and outfits covers about 40 characters. Mascots are costumes over the base.
+
+**On your hybrid (F).** Two keepers from it. First, **vertical sections as set-pieces**, not as the main mode: the Episode 1 crash escape and the Episode 10 collapse are natural "falling through the Moistnet" descents. Second, an **overworld as a map screen**, not a walkable top-down map. Moving "level to level" through a Moistnet map app is cheap and fits the world.
+
+---
+
+## 9. The Moistnet layer (v0.2)
+
+Your instinct is right: this deserves as much design as the rest. My proposal is that the game has **two layers**, the **World** (rooms, people, duels) and the **Feed** (the Moistnet), and the Feed is half the game, not a menu.
+
+### 9.1 Three states
+- **Glance:** an always-on ticker and notification badge. Canon headlines, comments, tags scrolling.
+- **Open:** one button (Select or Y, remappable) opens the full Feed as an overlay. The world slows but does not stop, so scrolling has a cost. That is the "people live online" idea made into a mechanic.
+- **Locked:** the game can take it away. Crankeen's Luddening has no Feed. Terence's turns to test patterns. In Episode 10 the apps vanish one by one. The final Scrunch scene has none.
+
+### 9.2 What it does mechanically
+- **Your profile is your character sheet.** Followers are Clout, authenticity is Leak, Tags Earned are your titles.
+- **The inbox is the quest log.** Quests arrive as DMs, summons, tags and group chats.
+- **DMs and group chats carry relationships** and overflow dialogue (Tad and Krunk spamming Scrunch).
+- **Chat is the crowd.** In duels and livestreams the comment stream is the live feedback on your tone choices. The crowd meter is the chat.
+- **The map is a check-in app.** Travel between levels there.
+- **Storefronts are the shop.** GushHub, Forgivr, MANIFEST MEN, the GULPZONE loyalty app (coupons from the canon).
+- **Search and investigation puzzles.** Hypnospace-style: find the page, find the clue.
+- **The world reacts in real time.** Everything you do spawns posts, ratios and tags that appear in the Feed.
+
+### 9.3 Every protagonist has a different device
+This slots straight into the Protagonist Profile (3.8): Scrunch gets alerts in his frontal lobe, Shaylee has the GushHub tablet, Runchard has his MoistPrivate browsing history (the boot catalogs), Lexxi has the GULPZONE register and her vape, Alphus *is* the weather app, Daryl has cables and Jeeves, Crankeen has a Nokia brick and a mailing list.
+
+### 9.4 The skin decays
+Glossy modern slop in Episode 1, corporate in 5, then Web 1.0 gray, then BIOS, then nothing. It is a theme swap, so it is cheap, and it matches the canon ("the rain turned into BIOS").
+
+### 9.5 The app suite
+Your other files already supply parody brands to reuse: Moistnet itself, Sphinctergram, Taintbook, Gulpmail, Dinsey Plus, plus Canon Vol. 1's GushHub, Forgivr, Moistnet Live and the Graveslam betting feed. Start with 6-8 apps and one consistent UI language.
+
+### 9.6 Offline, always
+No live AI or network at runtime. Everything is pre-written text and templates, with reactive posts assembled from canon-voice fragments. That keeps it free, fast and handheld-friendly.
+
+### 9.7 Input
+Many Retroid and AYN models have touchscreens (verify yours). Support both **touch** and a **stick cursor**.
+
+### 9.8 Build the Moistnet first
+This is my strategic suggestion. The Feed is mostly UI and text, which is cheap, and text is what you have a lot of. It is also the most original piece. A playable Moistnet that runs Episode 1 as a Hypnospace-style experience, with a thin world layer, is a better first prototype than a 3D room.
+
+### Parking lot
+Your own ideas about rebuilding the internet go here when you're ready. Questions waiting for you: how much is browsable pages versus a feed, what the Moistnet's look is at its healthiest, and which apps matter most.
